@@ -23,6 +23,7 @@ module.exports = {
         },
         primary: "#f49b33",
         secondary: "#2b2b2b",
+        shade: "#5f5f5f",
       },
     },
   },
